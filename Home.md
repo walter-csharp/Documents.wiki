@@ -1,1 +1,1 @@
-Welcome to the Documents wiki!
+Welcome to the Documents wiki of ASCII DOC!
